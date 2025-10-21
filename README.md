@@ -27,3 +27,5 @@ Instala las dependencias:
 pip install -r requirements.txt
 Ejecuta la aplicación:
 streamlit run app.py
+
+https://sprint-7-qv32.onrender.com
